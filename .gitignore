@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.venv/
+venv/
+.env
+backend/.env
+backend/velox.db
+backend/instance/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+instance/
